@@ -11,7 +11,7 @@
 |---|---|---|---|
 | Đặng Nguyễn Hải Anh | TODO | Data generator (baseline + advanced scenarios) | TODO |
 | Vũ Trường Giang | TODO | Algorithm (beamforming + acquisition), repository | TODO |
-| Nguyễn Trần Đức Anh | TODO | Evaluator, validator, test cases | TODO |
+| Nguyễn Trần Đức Anh | 202514559 | Evaluator, validator, test cases | valarmoghuliss |
 | Nguyễn Công Dũng | TODO | Documentation, report, slides, demo | TODO |
 
 ## Initial task allocation
