@@ -1,0 +1,7 @@
+name: A3_doppler_cw
+description: "Satellite Doppler +2750 Hz (receiver must search Doppler) and a strong CW (single-tone) jammer at +300 kHz offset plus one wideband jammer."
+seed: 103
+satellite: {prn: 7, cn0_dbhz: 45, angle_deg: -15, code_delay_chips: 801, doppler_hz: 2750}
+jammers:
+  - {type: cw, angle_deg: 35, jnr_db: 60, offset_hz: 300000}
+  - {type: wideband, angle_deg: -60, jnr_db: 45}

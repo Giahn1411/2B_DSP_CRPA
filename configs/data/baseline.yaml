@@ -1,0 +1,10 @@
+# Baseline scenario (common Phase-1 model)
+name: B0_baseline_2jam
+description: "4-element ULA (d = lambda/2), GPS PRN 1 at +20 deg (C/N0 45 dB-Hz), 2 wideband jammers at -40/+55 deg, JNR 50 dB each, 10 ms"
+seed: 2026
+array: {num_elements: 4, d_over_lambda: 0.5}
+sampling: {fs_hz: 2046000, duration_ms: 10}
+satellite: {prn: 1, cn0_dbhz: 45, angle_deg: 20, code_delay_chips: 300, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -40, jnr_db: 50}
+  - {type: wideband, angle_deg: 55, jnr_db: 50}

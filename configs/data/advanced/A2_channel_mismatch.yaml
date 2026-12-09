@@ -1,0 +1,8 @@
+name: A2_channel_mismatch
+description: "Uncalibrated RF chains: gain std 1 dB, phase std 10 deg per element. The fixed DAS beam points the wrong way; PI does not use the steering vector at all."
+seed: 102
+satellite: {prn: 1, cn0_dbhz: 45, angle_deg: 20, code_delay_chips: 123, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -40, jnr_db: 50}
+  - {type: wideband, angle_deg: 55, jnr_db: 50}
+impairments: {channel_gain_db_std: 1.0, channel_phase_deg_std: 10.0}

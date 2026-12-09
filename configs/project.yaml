@@ -1,0 +1,23 @@
+project:
+  name: "DSP Challenge"
+  group_id: "2B"                        # repository 2B_DSP_CRPA, Drive folder Team-2B
+  topic: "CRPA - GPS anti-jamming antenna array with adaptive beamforming"
+  interface_version: "1.0.0"
+
+runtime:
+  language: "Python 3.10+ (numpy, matplotlib, pyyaml)"
+  entrypoint: "src/algorithm/run.py"
+  command: "python -m src.algorithm.run --method <method> --input <dataset.npz> --output <result.npz>"
+  max_runtime_seconds: 60               # longest case (A1, 50 ms, NLMS) takes about 2 s on a laptop
+
+data:
+  sampling_rate_hz: 2046000             # 2 samples per C/A chip
+  units: "complex baseband; thermal-noise power per element normalised to 1; angles in degrees from array broadside"
+  baseline_generator_command: "python -m src.data_generator.baseline.generate"
+  advanced_generator_command: "python -m src.data_generator.advanced.generate"
+
+evaluation:
+  command: "python -m src.evaluator.evaluate --data <dataset.npz> --result <result.npz>"
+  primary_metric: "sinr_out_db"         # output SINR after the first 1 ms, dB
+  higher_is_better: true
+  secondary_metrics: ["acq_success", "sinr_gain_db", "null_depths_db", "code_delay_error_chips"]

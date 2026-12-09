@@ -1,0 +1,20 @@
+# Pass criteria for the automatic tests (python -m src.evaluator.run_tests)
+# acq_success: C/A code delay within 1 chip and Doppler within 500 Hz
+# min_sinr_out_db: minimum output SINR; max_null_depth_db: every jammer must be below this (dB)
+cases:
+  - dataset: T1_no_jammer
+    methods:
+      single_element: {acq_success: true}
+      delay_and_sum: {acq_success: true, min_sinr_out_db: -8}
+      power_inversion: {acq_success: true}
+      mvdr: {acq_success: true, min_sinr_out_db: -8}
+  - dataset: T2_one_jammer
+    methods:
+      single_element: {acq_success: false}
+      power_inversion: {acq_success: true, max_null_depth_db: -40}
+      nlms_power_inversion: {acq_success: true}
+      mvdr: {acq_success: true, max_null_depth_db: -40}
+  - dataset: T3_three_jammers
+    methods:
+      power_inversion: {acq_success: true, max_null_depth_db: -40}
+      mvdr: {acq_success: true, max_null_depth_db: -40}

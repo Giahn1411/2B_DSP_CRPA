@@ -1,0 +1,7 @@
+name: A6_adc_14bit_strong
+description: "Same as A5 (JNR 70 dB) but with a 14-bit ADC: enough dynamic range, so adaptive nulling works again. Pair A5/A6 shows why CRPA front-ends need many ADC bits."
+seed: 105
+satellite: {prn: 1, cn0_dbhz: 45, angle_deg: 20, code_delay_chips: 640, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -40, jnr_db: 70}
+impairments: {adc_bits: 14, adc_rms_fraction: 0.25}

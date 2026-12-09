@@ -1,0 +1,758 @@
+[
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "single_element",
+    "sinr_out_db": -71.13110688807392,
+    "sinr_out_full_db": -71.1185844113509,
+    "sinr_out_second_half_db": -71.10909107794879,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 241.0,
+    "doppler_error_hz": 4500.0,
+    "acq_peak_to_mean_db": 4.5646545994430126,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0,
+      0.0
+    ],
+    "runtime_beamforming_s": 0.00016971100001228479
+  },
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "delay_and_sum",
+    "sinr_out_db": -43.386954121669646,
+    "sinr_out_full_db": -43.37201392632613,
+    "sinr_out_second_half_db": -43.398048157991155,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 27.74415276640427,
+    "code_delay_error_chips": 150.5,
+    "doppler_error_hz": 1500.0,
+    "acq_peak_to_mean_db": 4.787402884403351,
+    "acq_success": false,
+    "null_depths_db": [
+      -32.45588340525277,
+      -25.589115879394164
+    ],
+    "runtime_beamforming_s": 0.00014032699999688703
+  },
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "power_inversion",
+    "sinr_out_db": -15.333242340586374,
+    "sinr_out_full_db": -15.340377297024597,
+    "sinr_out_second_half_db": -15.395470926921789,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 55.79786454748754,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.400689662220696,
+    "acq_success": true,
+    "null_depths_db": [
+      -99.15635823852915,
+      -91.32351571425481
+    ],
+    "runtime_beamforming_s": 0.0007968339999990803
+  },
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -15.315878190266565,
+    "sinr_out_full_db": -15.336617502233363,
+    "sinr_out_second_half_db": -15.349573854322628,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 55.81522869780735,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.26864266781068,
+    "acq_success": true,
+    "null_depths_db": [
+      -90.10469541310451,
+      -86.2042517859222
+    ],
+    "runtime_beamforming_s": 0.0014916010000263213
+  },
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -15.08088255569981,
+    "sinr_out_full_db": -40.0333478015238,
+    "sinr_out_second_half_db": -15.140121175752617,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 56.05022433237411,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.466664850592085,
+    "acq_success": true,
+    "null_depths_db": [
+      -70.06426973427175,
+      -69.41851588973796
+    ],
+    "runtime_beamforming_s": 0.06967369200000917
+  },
+  {
+    "dataset_id": "B0_baseline_2jam",
+    "method": "mvdr",
+    "sinr_out_db": -12.110291530321327,
+    "sinr_out_full_db": -12.122165934453228,
+    "sinr_out_second_half_db": -12.125093267335485,
+    "sinr_single_element_db": -71.13110688807392,
+    "sinr_gain_db": 59.02081535775259,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 20.366067905183165,
+    "acq_success": true,
+    "null_depths_db": [
+      -102.20261593407015,
+      -95.37009929949114
+    ],
+    "runtime_beamforming_s": 0.0006583330000182741
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "single_element",
+    "sinr_out_db": -71.11478252182407,
+    "sinr_out_full_db": -71.11472179893903,
+    "sinr_out_second_half_db": -71.11091980937961,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 37.0,
+    "doppler_error_hz": 1000.0,
+    "acq_peak_to_mean_db": 2.2254636260130294,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0,
+      0.0
+    ],
+    "runtime_beamforming_s": 0.0006604380000112542
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "delay_and_sum",
+    "sinr_out_db": -51.14450092906816,
+    "sinr_out_full_db": -51.07106843033327,
+    "sinr_out_second_half_db": -53.29880813053521,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 19.97028159275591,
+    "code_delay_error_chips": 68.0,
+    "doppler_error_hz": 4500.0,
+    "acq_peak_to_mean_db": 3.287575482349232,
+    "acq_success": false,
+    "null_depths_db": [
+      -13.954502834041055,
+      -18.878719562245877
+    ],
+    "runtime_beamforming_s": 0.0006958400000200982
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "power_inversion",
+    "sinr_out_db": -37.414399625526194,
+    "sinr_out_full_db": -37.59555774425656,
+    "sinr_out_second_half_db": -37.67118811244908,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 33.700382896297874,
+    "code_delay_error_chips": 33.5,
+    "doppler_error_hz": 2000.0,
+    "acq_peak_to_mean_db": 2.9947950857978323,
+    "acq_success": false,
+    "null_depths_db": [
+      -30.454212150880142,
+      -29.056325447412913
+    ],
+    "runtime_beamforming_s": 0.0039107579999893005
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -25.46988358970765,
+    "sinr_out_full_db": -25.406646129719398,
+    "sinr_out_second_half_db": -25.19741190829787,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 45.64489893211642,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 7.987092823740958,
+    "acq_success": true,
+    "null_depths_db": [
+      -51.227251614331934,
+      -55.69924960624678
+    ],
+    "runtime_beamforming_s": 0.006882387000018753
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -15.614402078549618,
+    "sinr_out_full_db": -33.72018831161415,
+    "sinr_out_second_half_db": -15.710304724107338,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 55.50038044327445,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.35219522607967,
+    "acq_success": true,
+    "null_depths_db": [
+      -67.97828914389737,
+      -69.81668525038677
+    ],
+    "runtime_beamforming_s": 0.33569452499997965
+  },
+  {
+    "dataset_id": "A1_moving_jammer",
+    "method": "mvdr",
+    "sinr_out_db": -36.724376715446404,
+    "sinr_out_full_db": -36.91877281390612,
+    "sinr_out_second_half_db": -36.85881408691153,
+    "sinr_single_element_db": -71.11478252182407,
+    "sinr_gain_db": 34.390405806377665,
+    "code_delay_error_chips": 15.0,
+    "doppler_error_hz": 4000.0,
+    "acq_peak_to_mean_db": 2.8207102166009097,
+    "acq_success": false,
+    "null_depths_db": [
+      -32.13643760350844,
+      -29.278915756481403
+    ],
+    "runtime_beamforming_s": 0.0020433880000041427
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "single_element",
+    "sinr_out_db": -71.0209319420967,
+    "sinr_out_full_db": -71.02787412508232,
+    "sinr_out_second_half_db": -70.98987964760727,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 236.5,
+    "doppler_error_hz": 1500.0,
+    "acq_peak_to_mean_db": 4.3119986743874845,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0,
+      0.0
+    ],
+    "runtime_beamforming_s": 9.845400001040616e-05
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "delay_and_sum",
+    "sinr_out_db": -51.54164777994463,
+    "sinr_out_full_db": -51.55490155712843,
+    "sinr_out_second_half_db": -51.54525194032777,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 19.479284162152062,
+    "code_delay_error_chips": 408.0,
+    "doppler_error_hz": 2000.0,
+    "acq_peak_to_mean_db": 4.527446109827637,
+    "acq_success": false,
+    "null_depths_db": [
+      -23.035480232072366,
+      -17.60406198942135
+    ],
+    "runtime_beamforming_s": 0.00013295799999468727
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "power_inversion",
+    "sinr_out_db": -15.188558786148187,
+    "sinr_out_full_db": -15.188543604605025,
+    "sinr_out_second_half_db": -15.193515718633368,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 55.83237315594851,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.66754613979622,
+    "acq_success": true,
+    "null_depths_db": [
+      -126.17798801960036,
+      -95.49271480799217
+    ],
+    "runtime_beamforming_s": 0.000752784999974665
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -15.212705328379068,
+    "sinr_out_full_db": -15.195102152340272,
+    "sinr_out_second_half_db": -15.156220312567282,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 55.80822661371763,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.60953521476886,
+    "acq_success": true,
+    "null_depths_db": [
+      -85.43565472460696,
+      -92.97273675101572
+    ],
+    "runtime_beamforming_s": 0.0011038680000012846
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -15.092314443837223,
+    "sinr_out_full_db": -40.121849813334485,
+    "sinr_out_second_half_db": -15.096923277444553,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 55.92861749825947,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.800467349389674,
+    "acq_success": true,
+    "null_depths_db": [
+      -72.60486948343797,
+      -73.2600429009564
+    ],
+    "runtime_beamforming_s": 0.09621547500000815
+  },
+  {
+    "dataset_id": "A2_channel_mismatch",
+    "method": "mvdr",
+    "sinr_out_db": -12.410236980548305,
+    "sinr_out_full_db": -12.40416652284476,
+    "sinr_out_second_half_db": -12.358210684748908,
+    "sinr_single_element_db": -71.0209319420967,
+    "sinr_gain_db": 58.61069496154839,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 20.26448706659345,
+    "acq_success": true,
+    "null_depths_db": [
+      -109.92969259534071,
+      -97.30195757637794
+    ],
+    "runtime_beamforming_s": 0.00048152100001175313
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "single_element",
+    "sinr_out_db": -78.23588793095168,
+    "sinr_out_full_db": -78.23696819172032,
+    "sinr_out_second_half_db": -78.23401192791667,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 131.0,
+    "doppler_error_hz": 1250.0,
+    "acq_peak_to_mean_db": 8.641074212640001,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0,
+      0.0
+    ],
+    "runtime_beamforming_s": 0.00013810999999464002
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "delay_and_sum",
+    "sinr_out_db": -65.24503912970813,
+    "sinr_out_full_db": -65.24580911055965,
+    "sinr_out_second_half_db": -65.24567608046623,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 12.990848801243544,
+    "code_delay_error_chips": 131.0,
+    "doppler_error_hz": 1250.0,
+    "acq_peak_to_mean_db": 8.7120211243575,
+    "acq_success": false,
+    "null_depths_db": [
+      -12.956673934169345,
+      -14.370011070489252
+    ],
+    "runtime_beamforming_s": 0.00010000999998283078
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "power_inversion",
+    "sinr_out_db": -18.65791286595108,
+    "sinr_out_full_db": -18.667302625275322,
+    "sinr_out_second_half_db": -18.649234044083936,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 59.5779750650006,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 250.0,
+    "acq_peak_to_mean_db": 13.902432854045045,
+    "acq_success": true,
+    "null_depths_db": [
+      -108.09000672201135,
+      -87.87220245312233
+    ],
+    "runtime_beamforming_s": 0.00048008400000298934
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -18.647371747120797,
+    "sinr_out_full_db": -18.634156674246828,
+    "sinr_out_second_half_db": -18.655180409608665,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 59.588516183830876,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 250.0,
+    "acq_peak_to_mean_db": 13.964199186363523,
+    "acq_success": true,
+    "null_depths_db": [
+      -97.80136450921935,
+      -74.86152471660203
+    ],
+    "runtime_beamforming_s": 0.0009593549999920015
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -39.2948295270483,
+    "sinr_out_full_db": -50.84081551883184,
+    "sinr_out_second_half_db": -18.43059778796521,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 38.94105840390338,
+    "code_delay_error_chips": 220.5,
+    "doppler_error_hz": 1250.0,
+    "acq_peak_to_mean_db": 10.31372692012414,
+    "acq_success": false,
+    "null_depths_db": [
+      -88.73352130879964,
+      -77.3889743784783
+    ],
+    "runtime_beamforming_s": 0.06686586200001443
+  },
+  {
+    "dataset_id": "A3_doppler_cw",
+    "method": "mvdr",
+    "sinr_out_db": -12.462479295176811,
+    "sinr_out_full_db": -12.454268769247566,
+    "sinr_out_second_half_db": -12.460146331934975,
+    "sinr_single_element_db": -78.23588793095168,
+    "sinr_gain_db": 65.77340863577487,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 250.0,
+    "acq_peak_to_mean_db": 19.37237929033605,
+    "acq_success": true,
+    "null_depths_db": [
+      -104.82370469626866,
+      -97.2070793294899
+    ],
+    "runtime_beamforming_s": 0.0004545339999992848
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "single_element",
+    "sinr_out_db": -74.16726115712227,
+    "sinr_out_full_db": -74.1583181800483,
+    "sinr_out_second_half_db": -74.16618811689791,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 389.0,
+    "doppler_error_hz": 4000.0,
+    "acq_peak_to_mean_db": 4.922121398097879,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "runtime_beamforming_s": 9.26270000149998e-05
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "delay_and_sum",
+    "sinr_out_db": -55.027309881704625,
+    "sinr_out_full_db": -55.016540362089316,
+    "sinr_out_second_half_db": -55.007201616437754,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 19.139951275417644,
+    "code_delay_error_chips": 48.5,
+    "doppler_error_hz": 3500.0,
+    "acq_peak_to_mean_db": 4.7420894850062805,
+    "acq_success": false,
+    "null_depths_db": [
+      -32.45588340525277,
+      -25.589115879394164,
+      -29.38948590680571,
+      -13.498567477351454
+    ],
+    "runtime_beamforming_s": 9.283200000709257e-05
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "power_inversion",
+    "sinr_out_db": -53.771827021323666,
+    "sinr_out_full_db": -53.75941888784513,
+    "sinr_out_second_half_db": -53.81325183979471,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 20.395434135798602,
+    "code_delay_error_chips": 142.5,
+    "doppler_error_hz": 2500.0,
+    "acq_peak_to_mean_db": 4.902779921145935,
+    "acq_success": false,
+    "null_depths_db": [
+      -23.865386292092936,
+      -19.30615304852284,
+      -31.10710269858192,
+      -16.888243292487736
+    ],
+    "runtime_beamforming_s": 0.0004267609999999422
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -53.77908691276565,
+    "sinr_out_full_db": -53.7666633752151,
+    "sinr_out_second_half_db": -53.81129143805577,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 20.38817424435662,
+    "code_delay_error_chips": 142.5,
+    "doppler_error_hz": 2500.0,
+    "acq_peak_to_mean_db": 5.367496916585099,
+    "acq_success": false,
+    "null_depths_db": [
+      -23.948347757052517,
+      -19.518920032201578,
+      -30.942998486134833,
+      -16.75805740363699
+    ],
+    "runtime_beamforming_s": 0.0007604920000119364
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -53.85187105879436,
+    "sinr_out_full_db": -54.170631863628024,
+    "sinr_out_second_half_db": -53.895613153363946,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 20.31539009832791,
+    "code_delay_error_chips": 142.5,
+    "doppler_error_hz": 2500.0,
+    "acq_peak_to_mean_db": 5.190314398519521,
+    "acq_success": false,
+    "null_depths_db": [
+      -24.29280110158656,
+      -18.914112587110647,
+      -27.64248846666947,
+      -17.090078483981515
+    ],
+    "runtime_beamforming_s": 0.06985749800000463
+  },
+  {
+    "dataset_id": "A4_four_jammers",
+    "method": "mvdr",
+    "sinr_out_db": -53.32990566244757,
+    "sinr_out_full_db": -53.32039542531872,
+    "sinr_out_second_half_db": -53.36012050319599,
+    "sinr_single_element_db": -74.16726115712227,
+    "sinr_gain_db": 20.837355494674696,
+    "code_delay_error_chips": 142.5,
+    "doppler_error_hz": 2500.0,
+    "acq_peak_to_mean_db": 4.977802353929281,
+    "acq_success": false,
+    "null_depths_db": [
+      -26.317885002526435,
+      -18.55420377717153,
+      -30.786921191823765,
+      -17.84961945521922
+    ],
+    "runtime_beamforming_s": 0.0005494440000006762
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "single_element",
+    "sinr_out_db": -88.06349515431124,
+    "sinr_out_full_db": -88.05781343710004,
+    "sinr_out_second_half_db": -88.06452382385655,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 161.0,
+    "doppler_error_hz": 5000.0,
+    "acq_peak_to_mean_db": 4.454196128830056,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0
+    ],
+    "runtime_beamforming_s": 0.00011983100000634295
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "delay_and_sum",
+    "sinr_out_db": -55.75453581726967,
+    "sinr_out_full_db": -55.751332980910384,
+    "sinr_out_second_half_db": -55.7510286067282,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 32.30895933704157,
+    "code_delay_error_chips": 161.0,
+    "doppler_error_hz": 5000.0,
+    "acq_peak_to_mean_db": 4.589412672865851,
+    "acq_success": false,
+    "null_depths_db": [
+      -32.45588340525277
+    ],
+    "runtime_beamforming_s": 0.00011324400000489732
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "power_inversion",
+    "sinr_out_db": -45.598914907610784,
+    "sinr_out_full_db": -45.580790945088346,
+    "sinr_out_second_half_db": -45.36887036505029,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 42.46458024670046,
+    "code_delay_error_chips": 347.0,
+    "doppler_error_hz": 3500.0,
+    "acq_peak_to_mean_db": 4.566939130170654,
+    "acq_success": false,
+    "null_depths_db": [
+      -86.65916326350847
+    ],
+    "runtime_beamforming_s": 0.0006593769999767574
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -45.84488332448245,
+    "sinr_out_full_db": -45.854577376508075,
+    "sinr_out_second_half_db": -45.387687655038256,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 42.21861182982879,
+    "code_delay_error_chips": 235.5,
+    "doppler_error_hz": 500.0,
+    "acq_peak_to_mean_db": 4.475416600293057,
+    "acq_success": false,
+    "null_depths_db": [
+      -72.93448065204518
+    ],
+    "runtime_beamforming_s": 0.0010010150000141493
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -46.40280699247532,
+    "sinr_out_full_db": -57.06999564675445,
+    "sinr_out_second_half_db": -46.12201653819011,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 41.66068816183592,
+    "code_delay_error_chips": 194.5,
+    "doppler_error_hz": 5000.0,
+    "acq_peak_to_mean_db": 4.367154897411026,
+    "acq_success": false,
+    "null_depths_db": [
+      -54.87073757770958
+    ],
+    "runtime_beamforming_s": 0.06777025899998534
+  },
+  {
+    "dataset_id": "A5_adc_8bit_strong",
+    "method": "mvdr",
+    "sinr_out_db": -41.17210243531902,
+    "sinr_out_full_db": -41.168551947510544,
+    "sinr_out_second_half_db": -41.18224050799724,
+    "sinr_single_element_db": -88.06349515431124,
+    "sinr_gain_db": 46.89139271899222,
+    "code_delay_error_chips": 174.5,
+    "doppler_error_hz": 3000.0,
+    "acq_peak_to_mean_db": 4.581993853964383,
+    "acq_success": false,
+    "null_depths_db": [
+      -96.2922927687514
+    ],
+    "runtime_beamforming_s": 0.0006595769999933054
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "single_element",
+    "sinr_out_db": -88.06257057239318,
+    "sinr_out_full_db": -88.0569073355346,
+    "sinr_out_second_half_db": -88.0639626096128,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 0.0,
+    "code_delay_error_chips": 396.5,
+    "doppler_error_hz": 1500.0,
+    "acq_peak_to_mean_db": 4.460104613146117,
+    "acq_success": false,
+    "null_depths_db": [
+      0.0
+    ],
+    "runtime_beamforming_s": 0.00017426299999101502
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "delay_and_sum",
+    "sinr_out_db": -55.60647130142009,
+    "sinr_out_full_db": -55.60081762718299,
+    "sinr_out_second_half_db": -55.6084572891709,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 32.45609927097309,
+    "code_delay_error_chips": 396.5,
+    "doppler_error_hz": 1500.0,
+    "acq_peak_to_mean_db": 4.447845897861013,
+    "acq_success": false,
+    "null_depths_db": [
+      -32.45588340525277
+    ],
+    "runtime_beamforming_s": 0.00010465500000123029
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "power_inversion",
+    "sinr_out_db": -15.34316978587942,
+    "sinr_out_full_db": -15.221552238610974,
+    "sinr_out_second_half_db": -16.14190418036602,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 72.71940078651376,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 17.53520000180983,
+    "acq_success": true,
+    "null_depths_db": [
+      -106.80262196255686
+    ],
+    "runtime_beamforming_s": 0.0005371219999972254
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "sliding_power_inversion",
+    "sinr_out_db": -32.8979728172449,
+    "sinr_out_full_db": -32.53732139903111,
+    "sinr_out_second_half_db": -21.78608093126848,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 55.164597755148286,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 2.6378322401964245,
+    "acq_success": true,
+    "null_depths_db": [
+      -109.2223701235421
+    ],
+    "runtime_beamforming_s": 0.0009955989999923531
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "nlms_power_inversion",
+    "sinr_out_db": -33.48535279285836,
+    "sinr_out_full_db": -56.71231123102252,
+    "sinr_out_second_half_db": -23.85359020830066,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 54.57721777953483,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 2.3530392563483646,
+    "acq_success": true,
+    "null_depths_db": [
+      -81.79009336931132
+    ],
+    "runtime_beamforming_s": 0.08103423099998963
+  },
+  {
+    "dataset_id": "A6_adc_14bit_strong",
+    "method": "mvdr",
+    "sinr_out_db": -14.025286466445493,
+    "sinr_out_full_db": -13.968567643712479,
+    "sinr_out_second_half_db": -14.432638048028652,
+    "sinr_single_element_db": -88.06257057239318,
+    "sinr_gain_db": 74.03728410594769,
+    "code_delay_error_chips": 0.0,
+    "doppler_error_hz": 0.0,
+    "acq_peak_to_mean_db": 18.68730305121603,
+    "acq_success": true,
+    "null_depths_db": [
+      -111.85784489484621
+    ],
+    "runtime_beamforming_s": 0.0007488090000151715
+  }
+]

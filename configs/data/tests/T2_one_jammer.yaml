@@ -1,0 +1,7 @@
+name: T2_one_jammer
+description: "One wideband jammer, JNR 40 dB, 4 ms. Adaptive methods must null it and acquire."
+seed: 12
+sampling: {fs_hz: 2046000, duration_ms: 4}
+satellite: {prn: 1, cn0_dbhz: 50, angle_deg: 20, code_delay_chips: 250, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -30, jnr_db: 40}

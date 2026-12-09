@@ -1,0 +1,8 @@
+name: A1_moving_jammer
+description: "Platform yawing at 180 deg/s for 50 ms: jammer 1 sweeps -40 -> -31 deg, jammer 2 sweeps 55 -> 64 deg. Tests tracking (block PI vs sliding PI / LMS)."
+seed: 101
+sampling: {fs_hz: 2046000, duration_ms: 50}
+satellite: {prn: 1, cn0_dbhz: 45, angle_deg: 20, code_delay_chips: 517, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -40, jnr_db: 50, angle_rate_deg_per_s: 180}
+  - {type: wideband, angle_deg: 55, jnr_db: 50, angle_rate_deg_per_s: 180}

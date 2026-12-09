@@ -1,0 +1,7 @@
+name: A5_adc_8bit_strong
+description: "Very strong jammer (JNR 70 dB) with an 8-bit ADC and AGC: quantisation noise caused by the jammer raises the floor that the beamformer cannot remove."
+seed: 105
+satellite: {prn: 1, cn0_dbhz: 45, angle_deg: 20, code_delay_chips: 640, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -40, jnr_db: 70}
+impairments: {adc_bits: 8, adc_rms_fraction: 0.25}

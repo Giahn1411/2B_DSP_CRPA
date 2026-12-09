@@ -1,0 +1,9 @@
+name: T3_three_jammers
+description: "Three wideband jammers (= M-1), JNR 45 dB, 4 ms. Limit case that a 4-element array can still handle."
+seed: 13
+sampling: {fs_hz: 2046000, duration_ms: 4}
+satellite: {prn: 1, cn0_dbhz: 50, angle_deg: 20, code_delay_chips: 700, doppler_hz: 0}
+jammers:
+  - {type: wideband, angle_deg: -50, jnr_db: 45}
+  - {type: wideband, angle_deg: 50, jnr_db: 45}
+  - {type: wideband, angle_deg: -5, jnr_db: 45}
