@@ -9,10 +9,10 @@
 
 | Name | Student ID | Main responsibility | GitHub username |
 |---|---|---|---|
-| Đặng Nguyễn Hải Anh | TODO | Data generator (baseline + advanced scenarios) | TODO |
-| Vũ Trường Giang | TODO | Algorithm (beamforming + acquisition), repository | TODO |
+| Đặng Nguyễn Hải Anh | 20224295 | Data generator (baseline + advanced scenarios) | TODO |
+| Vũ Trường Giang | 20224308 | Algorithm (beamforming + acquisition), repository | TODO |
 | Nguyễn Trần Đức Anh | 202514559 | Evaluator, validator, test cases | valarmoghuliss |
-| Nguyễn Công Dũng | TODO | Documentation, report, slides, demo | TODO |
+| Nguyễn Công Dũng | 202514565 | Documentation, report, slides, demo | TODO |
 
 ## Initial task allocation
 
